@@ -1,0 +1,47 @@
+spring:
+  application:
+    name: veiculo
+
+  liquibase:
+    change-log: classpath:/db/changelog-master.xml
+
+  datasource:
+    url: jdbc:h2:mem:veiculo-db
+    driver-class-name: org.h2.Driver
+    username: admin
+    password: admin
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    open-in-view: false
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+  cache:
+    type: redis
+
+  data:
+    redis:
+      host: ${SPRING_REDIS_HOST:localhost}
+      port: ${SPRING_REDIS_PORT:6379}
+      timeout: 60000
+
+jwt:
+  secret: 5n6Qj4kJ2VtXhP0m0Xg0L2QK8lT5xA9mW8Yh9nVtP4s=
+  expiration: 3600000
+
+cambio:
+  cache-ttl-minutes: 60
+  awesome-api-url: https://economia.awesomeapi.com.br/json/last/USD-BRL
+  frankfurter-api-url: https://api.frankfurter.app/latest?from=USD&to=BRL
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs

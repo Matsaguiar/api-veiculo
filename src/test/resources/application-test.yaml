@@ -1,0 +1,9 @@
+spring:
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration
+
+cambio:
+  cache-ttl-minutes: 60
+  awesome-api-url: http://localhost:9090/json/last/USD-BRL
+  frankfurter-api-url: http://localhost:9090/latest?from=USD&to=BRL

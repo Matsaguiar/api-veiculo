@@ -1,0 +1,14 @@
+target/
+
+.classpath
+.project
+.settings/
+.factorypath
+
+*.log
+
+.DS_Store
+Thumbs.db
+
+*.mv.db
+*.trace.db

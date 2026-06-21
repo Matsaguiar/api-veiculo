@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<databaseChangeLog
+     xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="
+         http://www.liquibase.org/xml/ns/dbchangelog
+         https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+	<changeSet id="001-create-usuario" author="matheus">
+	
+	    <createTable tableName="usuario">
+	
+	        <column name="id" type="UUID">
+	            <constraints primaryKey="true"
+	                         nullable="false"/>
+	        </column>
+	
+	        <column name="login" type="VARCHAR(100)">
+	            <constraints nullable="false"
+	                         unique="true"/>
+	        </column>
+	
+	        <column name="senha" type="VARCHAR(255)">
+	            <constraints nullable="false"/>
+	        </column>
+	
+	        <column name="perfil" type="VARCHAR(20)">
+	            <constraints nullable="false"/>
+	        </column>
+	
+	        <column name="ativo" type="BOOLEAN"
+	                defaultValueBoolean="true">
+	            <constraints nullable="false"/>
+	        </column>
+	
+	        <column name="data_inclusao"
+	                type="TIMESTAMP">
+	            <constraints nullable="false"/>
+	        </column>
+	
+	        <column name="data_alteracao"
+	                type="TIMESTAMP"/>
+	
+	    </createTable>
+	
+	</changeSet>
+
+</databaseChangeLog>
